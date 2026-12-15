@@ -1,7 +1,20 @@
 {
-  "updated": "2026-11-02",
+  "updated": "2026-12-15",
   "theme": "5G / 6G",
   "articles": [
+    {
+      "date": "2026-12-14",
+      "category": "Réseaux mobiles",
+      "title": "La 5G de Free gagne du terrain dans la Somme - Univers Freebox",
+      "source": "Google News — télécommunications",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTVyZHljMnVtRFRMSXJXVURjSk9jRzhpWGFxME9pdWpva0dyUHhkMTFMVTd1c3FSVkFGNVVNRmd4cWdvV21oeHc2R1V5dnQzVE1fckNvVkwxZ1QxQ1h4c212NjhkOUhJMWZqZWdRaXVUT0wzdE90SWlMa09jZkRpdWVKMXZrYXFRNGdpYkVXWjFseXlv0gGaAUFVX3lxTFBmSEpjTU5vTkMwWkllUWc1bEJRR0NHRWM2R3hvZ1ZKUEVBZmtacTVJVmhLM201dm5YNHhLQ19LcjZ2QjQwMFBOUFFWSUF6QkYydUNKbjg2bG1scnVKYjlLNUhGUGQ3RGRvWWF3N0JhRmoxZW15cFgwemgxcV9yMFRCbVNfWGFGQVBpTThqeWFGUnh5Um5CQnZJTVE?oc=5",
+      "summary": "La 5G de Free gagne du terrain dans la Somme Univers Freebox",
+      "id": 30,
+      "image": "assets/images/veille/veille-5g.svg",
+      "image_prompt": "Illustration originale générique — remplacer par une image vérifiée si souhaité.",
+      "featured_text": "La 5G de Free gagne du terrain dans la Somme - Univers Freebox",
+      "approved_week": "2026-W51"
+    },
     {
       "date": "2026-10-28",
       "category": "6G et standardisation",
