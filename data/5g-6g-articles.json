@@ -4,6 +4,18 @@
   "articles": [
     {
       "date": "2026-12-14",
+      "category": "Innovation 5G",
+      "title": "À Rennes, des antennes 5G utilisées pour détecter les drones menaçants",
+      "source": "ici.fr, via Google News",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPS1F0aUxfU3F2MnBaVG1wUFU3WEROZDJWSkRuX0pTOS0xTWo3R0VsS042RnJ4b2N3eDhMRW5PZEJUdWxQaVVYOGFTQlJTaHAwdFZDSU9ldmtaVDFMTmltcEJrVjdpTFBXa1FINEJDSThhLVJVR3NCcVBLYlVkQTltYlpfMkdoU01RMHFmNWRzQWZ4WExYODQwWE5WU2p6NTlHLU9jQkhuMEdWRDZMdjdYUVJVUFliS2Y3dlBaMC1MYWNzVFZ0WHN1ZG5fa2N2S2UtNWhKYUR0aHROV2lob3lOcldEdlE1TVFNUGMxT2U5VXVVZ01JYnBwbURfR0JqUm1lVDNhYW1qMmp4UQ?oc=5",
+      "summary": "À Rennes, Orange expérimente l’utilisation des signaux émis par les antennes 5G pour détecter des drones. Cette application illustre la possibilité de réutiliser les infrastructures mobiles comme capteurs, au-delà de la simple transmission de données.",
+      "id": 32,
+      "image": "assets/images/veille/5g-01.jpg",
+      "image_prompt": "Illustration générique de la veille technologique.",
+      "featured_text": "À Rennes, des antennes 5G utilisées pour détecter les drones menaçants"
+    },
+    {
+      "date": "2026-12-14",
       "category": "Réseaux mobiles",
       "title": "La 5G de Free gagne du terrain dans la Somme - Univers Freebox",
       "source": "Google News — télécommunications",
@@ -14,6 +26,18 @@
       "image_prompt": "Illustration originale générique — remplacer par une image vérifiée si souhaité.",
       "featured_text": "La 5G de Free gagne du terrain dans la Somme - Univers Freebox",
       "approved_week": "2026-W51"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "6G et expérimentation",
+      "title": "La Chine lance des essais 6G dans huit régions pilotes",
+      "source": "Génération NT",
+      "url": "https://www.generation-nt.com/actualites/chine-essais-6g-huit-regions-2085221",
+      "summary": "La Chine déploie des expérimentations de la 6G dans huit régions afin de tester cette technologie en conditions réelles. Des essais dans la bande des 6 GHz doivent contribuer à préparer la standardisation et de futurs usages industriels.",
+      "id": 31,
+      "image": "assets/images/veille/5g-01.jpg",
+      "image_prompt": "Illustration générique de la veille technologique.",
+      "featured_text": "La Chine lance des essais 6G dans huit régions pilotes"
     },
     {
       "date": "2026-10-28",
@@ -65,16 +89,16 @@
       "image": "assets/images/veille/5g-09.jpg"
     },
     {
-      "id": 4,
+      "id": 6,
       "date": "2026-07-09",
-      "category": "Déploiement",
-      "title": "Travaux de l'Arcep pour préparer l'arrivée de la 5G",
+      "category": "Usages",
+      "title": "35,4 millions de cartes SIM actives sur les réseaux 5G en France",
       "source": "ARCEP",
-      "url": "https://www.arcep.fr/la-regulation/grands-dossiers-reseaux-mobiles/la-5g/travaux-de-larcep-pour-preparer-larrivee-de-la-5g.html",
-      "summary": "L'Arcep présente les travaux menés en France autour des fréquences, des expérimentations et du cadre réglementaire de la 5G.",
-      "image_prompt": "Carte de France avec antennes 5G et lignes de connexion entre les villes.",
-      "featured_text": "Comment la France a préparé l'arrivée de la 5G.",
-      "image": "assets/images/veille/5g-02.jpg"
+      "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/observatoire-des-marches-des-communications-electroniques-t1-2026-090726.html",
+      "summary": "Au premier trimestre 2026, l'Arcep comptabilise 35,4 millions de cartes SIM actives sur les réseaux 5G en France.",
+      "image_prompt": "Plusieurs smartphones connectés à une antenne 5G avec statistiques et graphique discret.",
+      "featured_text": "La 5G est-elle déjà devenue la norme en France ?",
+      "image": "assets/images/veille/5g-20.jpg"
     },
     {
       "id": 5,
@@ -89,16 +113,16 @@
       "image": "assets/images/veille/5g-05.jpg"
     },
     {
-      "id": 6,
+      "id": 4,
       "date": "2026-07-09",
-      "category": "Usages",
-      "title": "35,4 millions de cartes SIM actives sur les réseaux 5G en France",
+      "category": "Déploiement",
+      "title": "Travaux de l'Arcep pour préparer l'arrivée de la 5G",
       "source": "ARCEP",
-      "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/observatoire-des-marches-des-communications-electroniques-t1-2026-090726.html",
-      "summary": "Au premier trimestre 2026, l'Arcep comptabilise 35,4 millions de cartes SIM actives sur les réseaux 5G en France.",
-      "image_prompt": "Plusieurs smartphones connectés à une antenne 5G avec statistiques et graphique discret.",
-      "featured_text": "La 5G est-elle déjà devenue la norme en France ?",
-      "image": "assets/images/veille/5g-20.jpg"
+      "url": "https://www.arcep.fr/la-regulation/grands-dossiers-reseaux-mobiles/la-5g/travaux-de-larcep-pour-preparer-larrivee-de-la-5g.html",
+      "summary": "L'Arcep présente les travaux menés en France autour des fréquences, des expérimentations et du cadre réglementaire de la 5G.",
+      "image_prompt": "Carte de France avec antennes 5G et lignes de connexion entre les villes.",
+      "featured_text": "Comment la France a préparé l'arrivée de la 5G.",
+      "image": "assets/images/veille/5g-02.jpg"
     },
     {
       "id": 7,
@@ -113,18 +137,6 @@
       "image": "assets/images/veille/5g-15.jpg"
     },
     {
-      "id": 8,
-      "date": "2026-06-18",
-      "category": "Déploiement en France",
-      "title": "Observatoire des déploiements 5G",
-      "source": "ARCEP",
-      "url": "https://www.arcep.fr/cartes-et-donnees/nos-cartes/5g/derniers-chiffres.html",
-      "summary": "L'observatoire de l'Arcep permet de suivre l'évolution du déploiement commercial de la 5G en France métropolitaine.",
-      "image_prompt": "Carte de France sombre avec de nombreux points lumineux représentant les sites 5G.",
-      "featured_text": "Où en est réellement la 5G en France ?",
-      "image": "assets/images/veille/5g-22.jpg"
-    },
-    {
       "id": 9,
       "date": "2026-06-18",
       "category": "Couverture",
@@ -135,6 +147,18 @@
       "image_prompt": "Carte de couverture mobile française avec zones 4G et 5G.",
       "featured_text": "La couverture 5G vue depuis les cartes officielles.",
       "image": "assets/images/veille/5g-01.jpg"
+    },
+    {
+      "id": 8,
+      "date": "2026-06-18",
+      "category": "Déploiement en France",
+      "title": "Observatoire des déploiements 5G",
+      "source": "ARCEP",
+      "url": "https://www.arcep.fr/cartes-et-donnees/nos-cartes/5g/derniers-chiffres.html",
+      "summary": "L'observatoire de l'Arcep permet de suivre l'évolution du déploiement commercial de la 5G en France métropolitaine.",
+      "image_prompt": "Carte de France sombre avec de nombreux points lumineux représentant les sites 5G.",
+      "featured_text": "Où en est réellement la 5G en France ?",
+      "image": "assets/images/veille/5g-22.jpg"
     },
     {
       "id": 10,
@@ -233,18 +257,6 @@
       "image": "assets/images/veille/5g-03.jpg"
     },
     {
-      "id": 18,
-      "date": "2026-02-26",
-      "category": "6G / ISAC",
-      "title": "L'ETSI publie un rapport sur l'architecture ISAC pour la 6G",
-      "source": "ETSI",
-      "url": "https://www.etsi.org/newsroom/news/2646-gr-isc-003-6g-isac-system-ran-architectures/",
-      "summary": "Le rapport ETSI GR ISC 003 étudie les architectures permettant d'intégrer des capacités de détection dans les futurs réseaux 6G.",
-      "image_prompt": "Antenne 6G combinée à un radar et à des capteurs, visualisation de données 3D.",
-      "featured_text": "Avec la 6G, le réseau pourrait aussi détecter son environnement.",
-      "image": "assets/images/veille/5g-15.jpg"
-    },
-    {
       "date": "2026-02-26",
       "category": "6G et recherche",
       "title": "ETSI publie un rapport sur la sécurité, la vie privée et la durabilité de l’ISAC pour la 6G",
@@ -255,6 +267,18 @@
       "featured_text": "La 6G doit intégrer la sécurité et la protection de la vie privée dès sa conception.",
       "image": "assets/images/veille/5g-18.jpg",
       "id": 19
+    },
+    {
+      "id": 18,
+      "date": "2026-02-26",
+      "category": "6G / ISAC",
+      "title": "L'ETSI publie un rapport sur l'architecture ISAC pour la 6G",
+      "source": "ETSI",
+      "url": "https://www.etsi.org/newsroom/news/2646-gr-isc-003-6g-isac-system-ran-architectures/",
+      "summary": "Le rapport ETSI GR ISC 003 étudie les architectures permettant d'intégrer des capacités de détection dans les futurs réseaux 6G.",
+      "image_prompt": "Antenne 6G combinée à un radar et à des capteurs, visualisation de données 3D.",
+      "featured_text": "Avec la 6G, le réseau pourrait aussi détecter son environnement.",
+      "image": "assets/images/veille/5g-15.jpg"
     },
     {
       "id": 20,

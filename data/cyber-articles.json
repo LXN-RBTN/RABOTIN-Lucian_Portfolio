@@ -1,7 +1,43 @@
 {
-  "updated": "2026-11-02",
+  "updated": "2026-12-15",
   "theme": "Cybersécurité",
   "articles": [
+    {
+      "date": "2026-12-14",
+      "category": "Virtualisation",
+      "title": "Multiples vulnérabilités dans Xen : risque de déni de service",
+      "source": "CERT-FR",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+      "summary": "Le CERT-FR publie un avis sur plusieurs vulnérabilités de l’hyperviseur Xen pouvant provoquer un déni de service à distance. Les versions affectées doivent recevoir les correctifs recommandés par le projet Xen.",
+      "id": 32,
+      "image": "assets/images/veille/cyber-01.jpg",
+      "image_prompt": "Illustration générique de la veille technologique.",
+      "featured_text": "Multiples vulnérabilités dans Xen : risque de déni de service"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "Sécurité des réseaux",
+      "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises",
+      "source": "CERT-FR",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+      "summary": "Plusieurs failles dans HPE Aruba Networking Central On-Premises peuvent notamment permettre l’exécution de code à distance, une élévation de privilèges ou un déni de service. Le CERT-FR recommande d’appliquer les correctifs adaptés.",
+      "id": 31,
+      "image": "assets/images/veille/cyber-01.jpg",
+      "image_prompt": "Illustration générique de la veille technologique.",
+      "featured_text": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "Sécurité des applications",
+      "title": "Vulnérabilité dans VMware Tanzu RabbitMQ",
+      "source": "CERT-FR",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+      "summary": "Le CERT-FR signale une vulnérabilité dans VMware Tanzu RabbitMQ susceptible de permettre un contournement de la politique de sécurité. Les administrateurs doivent identifier les versions concernées et consulter les correctifs de l’éditeur.",
+      "id": 30,
+      "image": "assets/images/veille/cyber-01.jpg",
+      "image_prompt": "Illustration générique de la veille technologique.",
+      "featured_text": "Vulnérabilité dans VMware Tanzu RabbitMQ"
+    },
     {
       "date": "2026-10-30",
       "category": "Vulnérabilités Linux",
@@ -16,18 +52,6 @@
       "approved_week": "2026-W45"
     },
     {
-      "id": 1,
-      "date": "2026-10-09",
-      "category": "Outils de sécurité",
-      "title": "Vulnérabilité dans les produits Tenable",
-      "source": "CERT-FR",
-      "url": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1284/",
-      "summary": "Le CERT-FR signale une vulnérabilité dans des produits Tenable. L’avis précise qu’une réinstallation d’un composant peut être nécessaire après la mise à jour.",
-      "image_prompt": "Illustration de cybersécurité liée au sujet de l’article.",
-      "featured_text": "Vulnérabilité dans les produits Tenable",
-      "image": "assets/images/veille/cyber-06.jpg"
-    },
-    {
       "id": 2,
       "date": "2026-10-09",
       "category": "Réseaux et équipements",
@@ -38,6 +62,18 @@
       "image_prompt": "Illustration de cybersécurité liée au sujet de l’article.",
       "featured_text": "Vulnérabilité dans Citrix NetScaler ADC et Gateway",
       "image": "assets/images/veille/cyber-07.jpg"
+    },
+    {
+      "id": 1,
+      "date": "2026-10-09",
+      "category": "Outils de sécurité",
+      "title": "Vulnérabilité dans les produits Tenable",
+      "source": "CERT-FR",
+      "url": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1284/",
+      "summary": "Le CERT-FR signale une vulnérabilité dans des produits Tenable. L’avis précise qu’une réinstallation d’un composant peut être nécessaire après la mise à jour.",
+      "image_prompt": "Illustration de cybersécurité liée au sujet de l’article.",
+      "featured_text": "Vulnérabilité dans les produits Tenable",
+      "image": "assets/images/veille/cyber-06.jpg"
     },
     {
       "id": 11,
