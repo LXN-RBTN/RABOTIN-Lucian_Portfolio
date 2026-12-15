@@ -1,0 +1,111 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 4135 >>
+stream
+0.12 0.28 0.48 rg
+BT /F2 18 Tf 48 783 Td (AP 3.2 - Sujet de mission) Tj ET
+0.40 0.47 0.54 rg
+BT /F1 9 Tf 48 763 Td (Synthese du sujet - Domaine et decoupage du reseau M2L) Tj ET
+0.10 0.47 0.76 RG 1.4 w 48 754 m 547 754 l S
+0.08 0.35 0.57 rg
+BT /F2 12 Tf 48 728.0 Td (Contexte et objectifs) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 709.0 Td (La Maison des Ligues de Lorraine \(M2L\) souhaite isoler les flux du r\351seau et) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 694.0 Td (centraliser la gestion des utilisateurs et des postes. La mission AP 3.2 porte sur la) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 679.0 Td (mise en place d'un domaine Windows Server et le d\351coupage du r\351seau en VLAN.) Tj ET
+0.08 0.35 0.57 rg
+BT /F2 12 Tf 48 650.0 Td (Environnement technique pr\351vu) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 631.0 Td (- Commutateurs Cisco compatibles IEEE 802.1Q et routeur Cisco pour les liaisons Internet,) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 616.0 Td (DMZ et LAN.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 595.0 Td (- Proxmox VE h\351bergeant un serveur Windows Server 2025 avec Active Directory, DNS et) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 580.0 Td (DHCP.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 559.0 Td (- VLAN 100 : postes fixes ; VLAN 200 : postes nomades ; VLAN 300 : t\351l\351phonie IP.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 544.0 Td (D'autres VLAN sont possibles selon les besoins.) Tj ET
+0.08 0.35 0.57 rg
+BT /F2 12 Tf 48 515.0 Td (Travaux demand\351s dans le sujet) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 496.0 Td (- Cr\351er une nouvelle for\352t Active Directory, avec un domaine de type m2lX.lan, X) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 481.0 Td (d\351signant le num\351ro du groupe.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 460.0 Td (- Cr\351er les utilisateurs des ligues de basket, handball et volley et pr\351voir la gestion) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 445.0 Td (de leurs droits.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 424.0 Td (- Limiter les privil\350ges sur les postes et proposer une gestion des arriv\351es et d\351parts) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 409.0 Td (du personnel.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 388.0 Td (- \311viter le stockage local des donn\351es des utilisateurs ; pr\351voir des partages adapt\351s) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 373.0 Td (avec droits d'acc\350s, montage automatique, acc\350s hors ligne et historisation.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 352.0 Td (- Configurer et v\351rifier la segmentation VLAN pour les postes fixes, les postes nomades) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 337.0 Td (et la t\351l\351phonie.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 316.0 Td (- Pr\351voir le routage Internet / DMZ / LAN et les sauvegardes des configurations Cisco sur) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 301.0 Td (serveur et Nextcloud.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 280.0 Td (- Analyser les faiblesses d'Active Directory et proposer des mesures de protection.) Tj ET
+0.08 0.35 0.57 rg
+BT /F2 12 Tf 48 251.0 Td (Livrables et r\351ception) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 232.0 Td (- Plan du r\351seau d\351taill\351 et notice technique de mise en place des VLAN.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 211.0 Td (- Notice de sauvegarde externe de la configuration du commutateur.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 190.0 Td (- R\351capitulatif des GPO, des scripts et des configurations particuli\350res des diff\351rents) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 175.0 Td (services.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 154.0 Td (- D\351monstration des postes int\351gr\351s au domaine, des acc\350s r\351seau, des flux s\351par\351s et des) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 139.0 Td (sauvegardes.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 118.0 Td (Cette version est une synth\350se publique du sujet fourni par l'enseignant ; elle ne) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 103.0 Td (remplace pas le document p\351dagogique original.) Tj ET
+0.46 0.49 0.52 rg
+BT /F1 8 Tf 48 32 Td (AP 3.2 - M2L | Portfolio BTS SIO SISR ) Tj ET
+BT /F1 8 Tf 510 32 Td (1 / 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004437 00000 n 
+0000004534 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4636
+%%EOF

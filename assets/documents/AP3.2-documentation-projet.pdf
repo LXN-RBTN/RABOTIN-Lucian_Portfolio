@@ -1,0 +1,147 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 4261 >>
+stream
+0.12 0.28 0.48 rg
+BT /F2 18 Tf 48 783 Td (AP 3.2 - Dossier technique public) Tj ET
+0.40 0.47 0.54 rg
+BT /F1 9 Tf 48 763 Td (Synthese anonymisee des realisations et des tests) Tj ET
+0.10 0.47 0.76 RG 1.4 w 48 754 m 547 754 l S
+0.08 0.35 0.57 rg
+BT /F2 12 Tf 48 728.0 Td (Projet et organisation du groupe) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 709.0 Td (Projet M2L r\351alis\351 en deuxi\350me ann\351e de BTS SIO option SISR. Le groupe comprend Lucian,) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 694.0 Td (Noa et Ouassim. Les t\342ches ont \351t\351 r\351parties entre les routeurs Cisco, les commutateurs) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 679.0 Td (Cisco et l'infrastructure serveur virtualis\351e.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 658.0 Td (- Lucian : configuration des deux routeurs Cisco et r\351daction de la documentation) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 643.0 Td (g\351n\351rale du projet.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 622.0 Td (- Noa : pr\351paration du serveur Proxmox et des services Windows Server / Active Directory.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 601.0 Td (- Ouassim : configuration des deux commutateurs Cisco et documentation associ\351e.) Tj ET
+0.08 0.35 0.57 rg
+BT /F2 12 Tf 48 572.0 Td (Infrastructure r\351seau \351tudi\351e) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 553.0 Td (- Plan d'adressage IPv4 et segmentation en VLAN pour les ligues, le Wi-Fi, les visiteurs,) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 538.0 Td (les serveurs et la t\351l\351phonie.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 517.0 Td (- Interfaces et sous-interfaces Cisco, encapsulation 802.1Q, liens d'acc\350s et trunks) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 502.0 Td (entre \351quipements.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 481.0 Td (- Configuration de l'acc\350s Internet au moyen du NAT/PAT et de listes de contr\364le d'acc\350s) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 466.0 Td (\(ACL\).) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 445.0 Td (- Administration distante prot\351g\351e par SSH v2, sauvegarde locale de configuration et) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 430.0 Td (comptes administrateurs.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 409.0 Td (- V\351rification des communications, du cloisonnement et des param\350tres des \351quipements.) Tj ET
+0.08 0.35 0.57 rg
+BT /F2 12 Tf 48 380.0 Td (Infrastructure serveur) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 361.0 Td (- Installation de Proxmox VE sur serveur physique et acc\350s \340 son interface) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 346.0 Td (d'administration.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 325.0 Td (- Cr\351ation d'une machine virtuelle Windows Server 2025, param\351trage CPU, RAM, stockage et) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 310.0 Td (r\351seau.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 289.0 Td (- Installation des r\364les Active Directory Domain Services et DNS et promotion du) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 274.0 Td (contr\364leur de domaine.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 253.0 Td (- Pr\351paration des comptes, des groupes et des services pour les utilisateurs de la M2L.) Tj ET
+0.08 0.35 0.57 rg
+BT /F2 12 Tf 48 224.0 Td (Documentation et tests) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 205.0 Td (- Sch\351mas r\351seau, plan de VLAN, notes d'installation et configuration des routeurs et) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 190.0 Td (commutateurs.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 169.0 Td (- Proc\351dure d'utilisation d'un serveur TFTP pour la sauvegarde et le transfert de) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 154.0 Td (configurations ou d'images Cisco IOS.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 133.0 Td (- Comptes rendus des r\351unions de septembre \340 novembre 2026 retra\347ant la pr\351paration, les) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 118.0 Td (corrections de topologie et l'avancement.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 97.0 Td (- Tests \340 pr\351senter lors de la recette : connectivit\351 IP, acc\350s Internet, fonctionnement) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 60 82.0 Td (du domaine et s\351paration des flux.) Tj ET
+0.46 0.49 0.52 rg
+BT /F1 8 Tf 48 32 Td (AP 3.2 - M2L | Portfolio BTS SIO SISR ) Tj ET
+BT /F1 8 Tf 510 32 Td (1 / 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1300 >>
+stream
+0.12 0.28 0.48 rg
+BT /F2 18 Tf 48 783 Td (AP 3.2 - Dossier technique public) Tj ET
+0.40 0.47 0.54 rg
+BT /F1 9 Tf 48 763 Td (Synthese anonymisee des realisations et des tests) Tj ET
+0.10 0.47 0.76 RG 1.4 w 48 754 m 547 754 l S
+0.08 0.35 0.57 rg
+BT /F2 12 Tf 48 736.0 Td (P\351rim\350tre de la version publique) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 717.0 Td (Cette synth\350se publique reprend les th\350mes du dossier de travail sans diffuser les) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 702.0 Td (adresses IP internes, les noms techniques d\351taill\351s, les comptes, les captures) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 687.0 Td (d'administration ni les configurations de s\351curit\351 compl\350tes. Certaines fonctions) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 672.0 Td (restent \340 finaliser et \340 tester.) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 651.0 Td (Source : documentation de groupe M2L transmise \(doc-ap2026.odt, 47 pages\). Pour le) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 636.0 Td (jury, l'original doit \352tre conserv\351 hors du d\351p\364t public s'il contient des donn\351es) Tj ET
+0.13 0.19 0.26 rg
+BT /F1 10 Tf 48 621.0 Td (d'infrastructure.) Tj ET
+0.46 0.49 0.52 rg
+BT /F1 8 Tf 48 32 Td (AP 3.2 - M2L | Portfolio BTS SIO SISR ) Tj ET
+BT /F1 8 Tf 510 32 Td (2 / 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000004569 00000 n 
+0000004705 00000 n 
+0000006056 00000 n 
+0000006153 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6255
+%%EOF
